@@ -1,13 +1,23 @@
-import React from 'react'
+// Home page - All components are in @/components/home/ folder
+import HeroSection from '@/components/home/hero-section';
+import MissionSection from '@/components/home/mission-section';
+import ImpactStats from '@/components/home/impact-stats';
+import RecentProjects from '@/components/home/recent-projects';
+import GalleryPreview from '@/components/home/gallery-preview';
+import CTASection from '@/components/home/cta-section';
 
 const Home = () => {
   return (
-    <div>
-      <h1 className='text-blue-500  font-bold text-3xl'>   
-        Hello here we get started with our app lets start from today we have to do something right now  </h1>
-   
+    <div className="min-h-screen">
+      <HeroSection />
+      <MissionSection />
+      <ImpactStats />
+      <RecentProjects />
+      <GalleryPreview />
+      <CTASection />
        </div>
-  )
-}
+  );
+};
 
-export default Home
+export default Home;
+
